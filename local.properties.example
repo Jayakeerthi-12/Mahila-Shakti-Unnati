@@ -1,0 +1,8 @@
+# local.properties — DO NOT commit this file to version control
+# Android SDK path (Android Studio fills this automatically)
+# sdk.dir=/Users/yourname/Library/Android/sdk
+
+# Gemini API key — get one free at https://aistudio.google.com/app/apikey
+# After adding your key, open app/build.gradle.kts and replace
+# "YOUR_GEMINI_API_KEY_HERE" with your actual key, or wire it via buildConfigField.
+GEMINI_API_KEY="AIzaSyC4agfjD9nPFjyEZsKhVxDfsK7bNOdW0IM"

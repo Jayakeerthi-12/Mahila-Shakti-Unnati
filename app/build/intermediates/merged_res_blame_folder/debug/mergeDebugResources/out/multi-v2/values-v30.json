@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.mahilashakti.unnati.app-mergeDebugResources-53:/values-v30/values-v30.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\POOJA PATIL\\.gradle\\caches\\8.9\\transforms\\3938176261df97bd06c1384a2446f679\\transformed\\jetified-material3-release\\res\\values-v30\\values-v30.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "72",
+                        "endOffsets": "123"
+                    }
+                }
+            ]
+        }
+    ]
+}
