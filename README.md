@@ -26,7 +26,7 @@ Mahila Shakti Unnati is an Android application designed to manage group finances
 
 - Android Studio (Koala or newer recommended)
 - JDK 17
-- A Google Gemini API Key (get it from [Google AI Studio](https://aistudio.google.com/))
+- A latest LLM Model API Key (get it from [Google AI Studio](https://aistudio.google.com/))
 
 ### Installation & Configuration
 
