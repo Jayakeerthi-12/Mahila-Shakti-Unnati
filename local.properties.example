@@ -5,4 +5,4 @@
 # Gemini API key — get one free at https://aistudio.google.com/app/apikey
 # After adding your key, open app/build.gradle.kts and replace
 # "YOUR_GEMINI_API_KEY_HERE" with your actual key, or wire it via buildConfigField.
-GEMINI_API_KEY="AIzaSyC4agfjD9nPFjyEZsKhVxDfsK7bNOdW0IM"
+GEMINI_API_KEY="AIzaSyBhPhuU0dPGaO5fFPf5rnToe2KSzhgiQRg"
