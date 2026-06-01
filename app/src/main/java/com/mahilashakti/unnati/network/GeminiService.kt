@@ -34,7 +34,11 @@ class GeminiService(private val apiKey: String) {
                 connection.readTimeout = 30_000
 
                 // Build JSON safely — no manual string interpolation
-                val prompt = "Context: $contextData\nQuestion: $question"
+                val prompt = """
+                    System: You are an expert financial advisor for 'Mahila Shakti Unnati', helping women in self-help groups.
+                    Context Data: $contextData
+                    User Question: $question
+                """.trimIndent()
                 val requestBody = JSONObject().apply {
                     put("contents", JSONArray().apply {
                         put(JSONObject().apply {

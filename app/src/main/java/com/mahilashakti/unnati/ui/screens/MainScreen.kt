@@ -106,7 +106,12 @@ fun MainScreen(viewModel: FinanceViewModel, geminiService: GeminiService) {
                         if (aiQuestion.isNotBlank()) {
                             scope.launch {
                                 isAiLoading = true
-                                val context = "Group has ${members.size} active members."
+                                val context = """
+                                    You are the AI Financial Assistant for 'Mahila Shakti Unnati', an app designed for Women's Self-Help Groups (SHGs). 
+                                    The group currently has ${members.size} active members. 
+                                    Your goal is to provide financial advice, explain government schemes, and help with group management. 
+                                    Keep answers simple, encouraging, and relevant to women entrepreneurs.
+                                """.trimIndent()
                                 aiAnswer = geminiService.askFinancialQuestion(aiQuestion, context)
                                 isAiLoading = false
                             }
